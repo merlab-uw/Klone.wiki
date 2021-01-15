@@ -37,6 +37,6 @@ sbatch shell.script
 
 - ``--time=dd-hh:mm:ss`` is the "wall" time, or how long we are reserving the node for our use. This argument requires some consideration and knowledge about the program you're running prior to execution. Selecting too little wall time will cause the scheduler to kill your process mid-run when time runs out. Selecting too much time limits other's ability to use Klone functions, but the scheduler releases a node upon program completion usually, so this is a secondary consideration.
 
-- --mem=500G specifies how much memory (RAM) to allocate to the process.
+- ``--mem=500G`` specifies how much memory (RAM) to allocate to the process.
 
 - ``--chdir=/gscratch/merlab/path/to/your/desired/directory`` indicates the working directory where output will be written, and how things will be referenced inside of the home node. Ideally this will be on the /gscratch/merlab/ drive, but there's no requirement for this. See the Data storage & system organization section of the wiki for more info.
