@@ -1,6 +1,6 @@
 ### rsync
 
-``rsync`` is a handy tool for moving data to/from servers (like ours on Klone). It copies specified files/folders from one location to another. Additionally, it verifies data integrity after the files have been transferred. 
+``rsync`` is a handy tool for moving data to/from servers, such as between our local machines and Klone. It copies specified files/folders from one location to another. Additionally, it verifies data integrity after the files have been transferred. 
 
 
 To move files to Klone, use
